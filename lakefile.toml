@@ -1,0 +1,6 @@
+name = "doubao-nobel-aav-vector-gene-therapy-skill"
+version = "0.1.0"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
